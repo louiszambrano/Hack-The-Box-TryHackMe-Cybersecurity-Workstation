@@ -1,8 +1,10 @@
 <div align="center">
 
+# 🚀 HackReady | Hack The Box & TryHackMe Workstation
+
+
 <img src="assets/hackready-banner.svg" alt="HackReady — Hack The Box and TryHackMe workstation" width="100%">
 
-# 🚀 HackReady | Hack The Box & TryHackMe Workstation
 
 ### From Fresh Install to Hack Ready
 
